@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Secrets & API Keys
+.env
+.env.local
+.env.*.local
+secrets.xml
+gradle.properties
+
+# IDE & Local Development
+.idea/
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts
+.gradle/
+build/
+.build/
